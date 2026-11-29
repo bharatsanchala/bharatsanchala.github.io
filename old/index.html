@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Private</title>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f5f5f3;font-family:Georgia,serif;color:#141310}form{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;padding:1rem}input,button{font:inherit;padding:.6em 1em;border:1px solid #c4c4c0;border-radius:100px;background:#fff}button{background:#141310;color:#fff;cursor:pointer}p{width:100%;text-align:center;font-size:.8rem;color:#5a5a56;margin:.4rem 0 0}</style>
+<script src="../oldsite.js"></script></head><body>
+<form id="f"><input type="password" id="k" placeholder="Access key" autocomplete="off" required><button>Open</button><p id="m"></p></form>
+<script>
+function show(h){document.open();document.write(h);document.close();}
+try{var s=sessionStorage.getItem('oldsite-key');if(s){oldSiteDecrypt(s,'site.enc').then(show,function(){sessionStorage.removeItem('oldsite-key');});}}catch(e){}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var k=document.getElementById('k').value,m=document.getElementById('m');m.textContent='Opening…';
+oldSiteDecrypt(k,'site.enc').then(function(h){try{sessionStorage.setItem('oldsite-key',k);}catch(e){}show(h);},function(){m.textContent='Incorrect access key.';});});
+</script></body></html>
