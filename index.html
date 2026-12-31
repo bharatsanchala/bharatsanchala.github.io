@@ -528,7 +528,7 @@ footer{padding:2rem clamp(1.4rem,5vw,4rem);border-top:1px solid var(--border);di
 .rw-track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.4rem .2rem 1rem;flex:1;scrollbar-width:thin;}
 .rw-shot{flex:0 0 auto;scroll-snap-align:start;margin:0;}
 .rw-shot img{display:block;height:360px;width:auto;border-radius:10px;border:1px solid var(--border);}
-@media(max-width:600px){.rw-shot img{height:300px;}}
+@media(max-width:600px){.rw-track{align-items:flex-start;}.rw-shot img{height:auto;width:82vw;}}
 .rw-btn{flex:0 0 auto;width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:1.4rem;line-height:1;cursor:pointer;}
 .rw-btn:hover{border-color:var(--accent);color:var(--accent);}
 .rw-note{font-family:var(--mono);font-size:.66rem;color:var(--muted);margin-top:.2rem;}
@@ -1215,18 +1215,29 @@ footer{padding:2rem clamp(1.4rem,5vw,4rem);border-top:1px solid var(--border);di
   <div class="rw-wrap">
     <button class="rw-btn rw-prev" aria-label="Previous" type="button">&#8249;</button>
     <div class="rw-track" id="rw-track" tabindex="0" aria-label="Feedback, scroll horizontally">
-<figure class="rw-shot"><img src="assets/feedback/fb01.jpg" alt="LinkedIn comment: One of best visualization! Show the interconnected between lattice and planes, really appreciated for this info!" loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb02.jpg" alt="LinkedIn comment: This is extremely clarifying! Not only does it locate the orientation on the diagram, but also shows the corresponding pattern!" loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb03.jpg" alt="LinkedIn comment: Nice graphical presentation! Have not seen the Bernoulli principal presented this way before." loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb04.jpg" alt="LinkedIn comment: Very nice visualisation about the phenomena and solutions to it." loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb05.jpg" alt="LinkedIn comment: Excellent animation!" loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb06.jpg" alt="LinkedIn comment: Excellent illustration of effect of quantum size vs its optical properties." loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb07.jpg" alt="LinkedIn comment: Very educative illustration of a raster!" loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb08.jpg" alt="LinkedIn comment: Lovely refresher of the basics! Thanks a lot." loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb09.jpg" alt="LinkedIn comment: I enjoy your contents very much! This particular concept is very useful in modelling the dielectric thickness using ellipsometry." loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb10.jpg" alt="LinkedIn comment: Excellent" loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb11.jpg" alt="LinkedIn comment: Nicely explained! Thanks for share" loading="lazy"></figure>
-<figure class="rw-shot"><img src="assets/feedback/fb12.jpg" alt="LinkedIn comment: Great Explanation. Thanks a lot." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb13.jpg" width="800" height="583" alt="LinkedIn comment: Beautifully explained. The pyramid texturing point is the one I see on the manufacturing side — light trapping is not decoration, it is extra chances for the photon to be absorbed instead of reflected away." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb14.jpg" width="800" height="533" alt="LinkedIn comment: Excellent breakdown, Bharat! Great explanation of how trace doping dramatically increases conductivity while maintaining overall charge neutrality. The distinction between mobile carriers and fixed ions is a key insight. Very well illustrated!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb15.jpg" width="800" height="627" alt="LinkedIn comment: Great explanation. The shift from FinFET to GAA highlights how semiconductor innovation is addressing scaling challenges. GAA&#x27;s improved electrostatic control and reduced leakage will be crucial for next-generation chip performance and advanced node development." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb16.jpg" width="800" height="477" alt="LinkedIn comment: Goldmine of a post Bharat S. Sanchala! Thanks for sharing :)" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb17.jpg" width="800" height="534" alt="LinkedIn comment: Very Schematic and good explanation of the transition from atomic level to energy band gap. The draft allows to understand schematically the difference between an atomic energy level and the energy level in a semiconductor bulk" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb18.jpg" width="800" height="487" alt="LinkedIn comment: Thanks for sharing. A great way of presenting theory in a simpler way. Expecting many of such presentations that make complex theories ,easy to visualize and grasp." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb19.jpg" width="800" height="512" alt="LinkedIn comment: This is one of the clearest explanations of spin-transfer torque and magnetic precession I’ve seen, Bharat. Visualizing that electron &quot;twist&quot; really demystifies how STT-MRAM achieves true non-volatility with zero standby power. It is exciting to see its adoption accelerate across automotive and IoT applications!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb20.jpg" width="800" height="518" alt="LinkedIn comment: Thank you, Bharat S. Sanchala! Really well done. You packed a lot of depth into this post while keeping it super accessible, structured, and easy to read. Great breakdown!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb21.jpg" width="800" height="547" alt="LinkedIn comment: What a clear way to link a 17th century idea to chip making today. Starting with sound bending round a corner makes diffraction easy to picture, and the link to extreme ultraviolet light is a lovely touch. Thank you for sharing this." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb22.jpg" width="800" height="364" alt="LinkedIn comment: Brilliant depiction!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb23.jpg" width="800" height="494" alt="LinkedIn comment: You are doing wonderful" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb01.jpg" width="800" height="665" alt="LinkedIn comment: One of best visualization! Show the interconnected between lattice and planes, really appreciated for this info!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb02.jpg" width="800" height="661" alt="LinkedIn comment: This is extremely clarifying! Not only does it locate the orientation on the diagram, but also shows the corresponding pattern!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb03.jpg" width="800" height="289" alt="LinkedIn comment: Nice graphical presentation! Have not seen the Bernoulli principal presented this way before." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb04.jpg" width="800" height="622" alt="LinkedIn comment: Very nice visualisation about the phenomena and solutions to it." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb05.jpg" width="800" height="585" alt="LinkedIn comment: Excellent animation!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb06.jpg" width="800" height="484" alt="LinkedIn comment: Excellent illustration of effect of quantum size vs its optical properties." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb07.jpg" width="800" height="397" alt="LinkedIn comment: Very educative illustration of a raster!" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb08.jpg" width="800" height="592" alt="LinkedIn comment: Lovely refresher of the basics! Thanks a lot." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb09.jpg" width="800" height="510" alt="LinkedIn comment: I enjoy your contents very much! This particular concept is very useful in modelling the dielectric thickness using ellipsometry." loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb10.jpg" width="800" height="350" alt="LinkedIn comment: Excellent" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb11.jpg" width="800" height="567" alt="LinkedIn comment: Nicely explained! Thanks for share" loading="lazy"></figure>
+<figure class="rw-shot"><img src="assets/feedback/fb12.jpg" width="800" height="324" alt="LinkedIn comment: Great Explanation. Thanks a lot." loading="lazy"></figure>
     </div>
     <button class="rw-btn rw-next" aria-label="Next" type="button">&#8250;</button>
   </div>
